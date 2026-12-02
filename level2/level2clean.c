@@ -43,7 +43,7 @@ int main(void)
     int counter;
     int matchinput;
 
-    number[4] = '\0';
+    number[3] = '\0';
     printf("Please enter key: ");
     matchinput = scanf("%s", input);
     if (matchinput != 1) {
